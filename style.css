@@ -5,18 +5,20 @@
 :root {
   --bg: #fafafa;
   --surface: #ffffff;
+
   --text: #252b35;
   --muted: #707887;
+
   --border: #e7e9ee;
 
   --blue: #4f6fd8;
   --blue-soft: #f1f4ff;
 
-  --green-soft: #f2f8f5;
   --green: #34775a;
+  --green-soft: #f2f8f5;
 
-  --orange-soft: #fff6ef;
   --orange: #b7693f;
+  --orange-soft: #fff6ef;
 
   --code: #202733;
   --code-text: #edf2f7;
@@ -49,6 +51,7 @@ body {
     sans-serif;
 
   background: var(--bg);
+
   color: var(--text);
 
   line-height: 1.75;
@@ -82,27 +85,23 @@ img {
 }
 
 
-/*
-  IMPORTANT :
-
-  Le bouton Sommaire et le logo sont DIRECTEMENT
-  dans .topbar-inner.
-
-  Le gap ci-dessous crée donc réellement
-  l'espace entre les deux.
-*/
-
 .topbar-inner {
   width: 100%;
   height: 62px;
 
-  padding: 0 28px;
+  padding: 0 30px;
 
   display: flex;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: space-between;
+}
 
-  gap: 48px;
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+
+  gap: 42px;
 }
 
 
@@ -111,9 +110,6 @@ img {
 ========================================================= */
 
 .logo {
-  display: inline-flex;
-  align-items: center;
-
   color: var(--text);
 
   font-weight: 700;
@@ -125,11 +121,12 @@ img {
 
 
 /* =========================================================
-   BOUTON SOMMAIRE
+   SOMMAIRE BUTTON
 ========================================================= */
 
 .toc-button {
   display: inline-flex;
+
   align-items: center;
 
   gap: 8px;
@@ -139,6 +136,7 @@ img {
   padding: 7px 12px;
 
   border: 1px solid var(--border);
+
   border-radius: 7px;
 
   background: white;
@@ -149,18 +147,11 @@ img {
 
   cursor: pointer;
 
-  white-space: nowrap;
-
   transition:
     background 0.2s ease,
     border-color 0.2s ease;
 }
 
-.menu-icon {
-  font-size: 1rem;
-
-  line-height: 1;
-}
 
 .toc-button:hover {
   background: #f5f6f8;
@@ -169,18 +160,73 @@ img {
 }
 
 
+.menu-icon {
+  font-size: 1rem;
+
+  line-height: 1;
+}
+
+
 /* =========================================================
-   BARRE DE PROGRESSION
+   LANGUAGE SWITCHER
+========================================================= */
+
+.language-switcher {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  font-size: 0.82rem;
+
+  color: #a1a7b2;
+}
+
+
+.lang-button {
+  padding: 4px 2px;
+
+  border: none;
+
+  background: transparent;
+
+  color: #9ba2ae;
+
+  font-size: 0.82rem;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: color 0.2s ease;
+}
+
+
+.lang-button:hover {
+  color: var(--text);
+}
+
+
+.lang-button.active {
+  color: var(--blue);
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   PROGRESSION
 ========================================================= */
 
 .progress-track {
   height: 2px;
-
-  background: transparent;
 }
+
 
 .progress-bar {
   width: 0;
+
   height: 100%;
 
   background: var(--blue);
@@ -217,22 +263,22 @@ img {
   transition: transform 0.25s ease;
 }
 
+
 .toc.open {
   transform: translateX(0);
 }
+
 
 .toc-header {
   display: flex;
 
   align-items: center;
+
   justify-content: space-between;
 
   margin-bottom: 25px;
 }
 
-.toc-header strong {
-  font-size: 1rem;
-}
 
 .close-toc {
   width: 32px;
@@ -246,6 +292,7 @@ img {
   padding: 0;
 
   border: none;
+
   border-radius: 6px;
 
   background: transparent;
@@ -257,11 +304,13 @@ img {
   cursor: pointer;
 }
 
+
 .close-toc:hover {
   background: #f3f4f6;
 
   color: var(--text);
 }
+
 
 .toc-links {
   display: flex;
@@ -270,6 +319,7 @@ img {
 
   gap: 3px;
 }
+
 
 .toc-links a {
   padding: 8px 10px;
@@ -286,6 +336,7 @@ img {
     color 0.2s ease,
     background 0.2s ease;
 }
+
 
 .toc-links a:hover {
   color: var(--blue);
@@ -316,6 +367,7 @@ img {
     visibility 0.25s ease;
 }
 
+
 .toc-overlay.open {
   opacity: 1;
 
@@ -338,17 +390,24 @@ img {
     90px;
 }
 
+
 .hero h1 {
   max-width: 700px;
 
   margin: 8px 0 20px;
 
-  font-size: clamp(2.8rem, 8vw, 5.2rem);
+  font-size:
+    clamp(
+      2.8rem,
+      8vw,
+      5.2rem
+    );
 
   letter-spacing: -0.055em;
 
   line-height: 1;
 }
+
 
 .kicker {
   color: var(--blue);
@@ -362,6 +421,7 @@ img {
   letter-spacing: 0.08em;
 }
 
+
 .lead {
   max-width: 670px;
 
@@ -370,6 +430,7 @@ img {
   font-size: 1.25rem;
 }
 
+
 .intro-note {
   margin-top: 25px;
 
@@ -377,6 +438,7 @@ img {
 
   font-size: 0.92rem;
 }
+
 
 .start-link {
   display: inline-block;
@@ -390,13 +452,14 @@ img {
   text-decoration: none;
 }
 
+
 .start-link:hover {
   text-decoration: underline;
 }
 
 
 /* =========================================================
-   CONTENU
+   CONTENT
 ========================================================= */
 
 .content {
@@ -410,15 +473,18 @@ img {
     110px;
 }
 
+
 .section {
   scroll-margin-top: 110px;
 }
+
 
 .content .section {
   padding: 75px 0;
 
   border-top: 1px solid var(--border);
 }
+
 
 .section-number {
   display: block;
@@ -434,7 +500,7 @@ img {
 
 
 /* =========================================================
-   TITRES
+   TITLES
 ========================================================= */
 
 h2 {
@@ -443,12 +509,18 @@ h2 {
     0
     28px;
 
-  font-size: clamp(1.8rem, 5vw, 2.55rem);
+  font-size:
+    clamp(
+      1.8rem,
+      5vw,
+      2.55rem
+    );
 
   line-height: 1.2;
 
   letter-spacing: -0.03em;
 }
+
 
 h3 {
   margin:
@@ -462,8 +534,18 @@ h3 {
 }
 
 
+h4 {
+  margin:
+    34px
+    0
+    14px;
+
+  font-size: 1.05rem;
+}
+
+
 /* =========================================================
-   TEXTE
+   TEXT
 ========================================================= */
 
 p {
@@ -472,6 +554,7 @@ p {
     0
     20px;
 }
+
 
 ul,
 ol {
@@ -482,6 +565,7 @@ ol {
     0
     25px;
 }
+
 
 li {
   margin-bottom: 6px;
@@ -499,6 +583,7 @@ code {
     monospace;
 }
 
+
 :not(pre) > code {
   padding: 2px 5px;
 
@@ -508,6 +593,7 @@ code {
 
   font-size: 0.92em;
 }
+
 
 pre {
   position: relative;
@@ -538,7 +624,7 @@ pre {
 
 
 /* =========================================================
-   BOUTON COPIER
+   COPY
 ========================================================= */
 
 .copy-button {
@@ -561,7 +647,13 @@ pre {
 
   border-radius: 6px;
 
-  background: rgba(255, 255, 255, 0.05);
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.05
+    );
 
   color: #9ca6b5;
 
@@ -576,38 +668,42 @@ pre {
     transform 0.1s ease;
 }
 
-.copy-button svg {
-  display: block;
 
+.copy-button svg {
   width: 16px;
   height: 16px;
 
   pointer-events: none;
 }
 
-.copy-button:hover {
-  background: rgba(255, 255, 255, 0.1);
 
+.copy-button:hover {
   color: white;
 
   opacity: 1;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.1
+    );
 }
+
 
 .copy-button:active {
   transform: scale(0.92);
 }
 
+
 .copy-button.copied {
   color: #8fd4b6;
-
-  background: rgba(143, 212, 182, 0.08);
-
-  opacity: 1;
 }
 
 
 /* =========================================================
-   BLOCS PÉDAGOGIQUES
+   PEDAGOGICAL BLOCKS
 ========================================================= */
 
 .note,
@@ -621,10 +717,12 @@ pre {
     18px
     20px;
 
-  border-left: 3px solid var(--blue);
+  border-left:
+    3px solid var(--blue);
 
   background: var(--blue-soft);
 }
+
 
 .warning {
   border-color: var(--orange);
@@ -632,11 +730,13 @@ pre {
   background: var(--orange-soft);
 }
 
+
 .practice {
   border-color: var(--green);
 
   background: var(--green-soft);
 }
+
 
 .note p,
 .warning p,
@@ -646,12 +746,13 @@ pre {
 
 
 /* =========================================================
-   RÉPONSES
+   DETAILS
 ========================================================= */
 
 details {
   margin-top: 18px;
 }
+
 
 summary {
   cursor: pointer;
@@ -661,17 +762,14 @@ summary {
   font-weight: 600;
 }
 
+
 summary:hover {
   text-decoration: underline;
 }
 
-details pre {
-  margin-bottom: 5px;
-}
-
 
 /* =========================================================
-   TABLEAUX
+   TABLES
 ========================================================= */
 
 .table-wrap {
@@ -682,6 +780,7 @@ details pre {
     0;
 }
 
+
 table {
   width: 100%;
 
@@ -689,6 +788,7 @@ table {
 
   border-collapse: collapse;
 }
+
 
 th,
 td {
@@ -699,10 +799,9 @@ td {
   text-align: left;
 
   border-bottom:
-    1px
-    solid
-    var(--border);
+    1px solid var(--border);
 }
+
 
 th {
   color: var(--muted);
@@ -724,18 +823,22 @@ figure {
     50px;
 }
 
+
 figure img {
   display: block;
 
+  max-height: 480px;
+
   margin: auto;
 
+  object-fit: contain;
+
   border:
-    1px
-    solid
-    var(--border);
+    1px solid var(--border);
 
   border-radius: 8px;
 }
+
 
 figcaption {
   margin-top: 10px;
@@ -762,6 +865,7 @@ figcaption {
   color: var(--code-text);
 }
 
+
 .terminal-output {
   min-height: 220px;
 
@@ -779,6 +883,7 @@ figcaption {
   white-space: pre-wrap;
 }
 
+
 .terminal-line {
   display: flex;
 
@@ -789,9 +894,7 @@ figcaption {
     18px;
 
   border-top:
-    1px
-    solid
-    #374151;
+    1px solid #374151;
 
   font-family:
     Consolas,
@@ -799,16 +902,18 @@ figcaption {
     monospace;
 }
 
+
 .terminal-line span {
   color: #8fd4b6;
 
   white-space: nowrap;
 }
 
+
 .terminal-line input {
   width: 100%;
 
-  border: 0;
+  border: none;
 
   outline: none;
 
@@ -824,7 +929,7 @@ figcaption {
 
 
 /* =========================================================
-   COMMANDES RAPIDES
+   TERMINAL COMMANDS
 ========================================================= */
 
 .command-chips {
@@ -837,15 +942,14 @@ figcaption {
   margin-top: 14px;
 }
 
+
 .command-chips button {
   padding:
     7px
     10px;
 
   border:
-    1px
-    solid
-    var(--border);
+    1px solid var(--border);
 
   border-radius: 6px;
 
@@ -861,6 +965,7 @@ figcaption {
   cursor: pointer;
 }
 
+
 .command-chips button:hover {
   background: var(--blue-soft);
 
@@ -873,24 +978,28 @@ figcaption {
 ========================================================= */
 
 .quiz-question {
-  margin-bottom: 35px;
+  margin-bottom: 38px;
 }
+
 
 .quiz-question > p:first-child {
   font-weight: 600;
 }
 
+
 .quiz-question label {
   display: block;
 
-  margin-bottom: 8px;
+  margin-bottom: 9px;
 
   cursor: pointer;
 }
 
+
 .quiz-question input {
-  margin-right: 6px;
+  margin-right: 7px;
 }
+
 
 .check-answer {
   margin-top: 12px;
@@ -912,9 +1021,6 @@ figcaption {
   cursor: pointer;
 }
 
-.check-answer:hover {
-  opacity: 0.9;
-}
 
 .feedback {
   margin-top: 10px;
@@ -922,9 +1028,11 @@ figcaption {
   font-weight: 600;
 }
 
+
 .feedback.correct {
   color: var(--green);
 }
+
 
 .feedback.incorrect {
   color: var(--orange);
@@ -932,7 +1040,7 @@ figcaption {
 
 
 /* =========================================================
-   FICHE MÉMO
+   MEMO
 ========================================================= */
 
 .memo-search {
@@ -943,9 +1051,7 @@ figcaption {
     12px;
 
   border:
-    1px
-    solid
-    var(--border);
+    1px solid var(--border);
 
   border-radius: 7px;
 
@@ -960,6 +1066,7 @@ figcaption {
   outline: none;
 }
 
+
 .memo-search:focus {
   border-color: var(--blue);
 
@@ -970,7 +1077,7 @@ figcaption {
 
 
 /* =========================================================
-   FIN
+   END
 ========================================================= */
 
 .ending {
@@ -986,17 +1093,28 @@ figcaption {
 
   .topbar-inner {
     padding: 0 16px;
-
-    gap: 24px;
   }
+
+
+  .topbar-left {
+    gap: 20px;
+  }
+
 
   .toc-button span:not(.menu-icon) {
     display: none;
   }
 
+
+  .language-switcher {
+    gap: 5px;
+  }
+
+
   .toc {
     width: min(290px, 85vw);
   }
+
 
   .hero {
     padding:
@@ -1005,13 +1123,16 @@ figcaption {
       60px;
   }
 
+
   .hero h1 {
     font-size: 3rem;
   }
 
+
   .lead {
     font-size: 1.08rem;
   }
+
 
   .content {
     padding:
@@ -1020,11 +1141,13 @@ figcaption {
       80px;
   }
 
+
   .content .section {
     padding:
       58px
       0;
   }
+
 
   pre {
     padding:
@@ -1036,19 +1159,16 @@ figcaption {
     font-size: 0.82rem;
   }
 
-  .copy-button {
-    top: 7px;
-    right: 7px;
-  }
 
   .terminal-line {
     flex-direction: column;
   }
+
 }
 
 
 /* =========================================================
-   ACCESSIBILITÉ
+   ACCESSIBILITY
 ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1057,9 +1177,12 @@ figcaption {
     scroll-behavior: auto;
   }
 
+
   *,
   *::before,
   *::after {
-    transition-duration: 0.01ms !important;
+    transition-duration:
+      0.01ms !important;
   }
+
 }

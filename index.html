@@ -20,22 +20,52 @@
 
     <div class="topbar-inner">
 
-      <button
-        id="tocButton"
-        class="toc-button"
-        type="button"
-        aria-label="Ouvrir le sommaire"
-        aria-expanded="false"
-      >
-        <span class="menu-icon">☰</span>
-        <span>Sommaire</span>
-      </button>
+      <div class="topbar-left">
 
-      <a href="#top" class="logo">
-        &gt;_ Bash
-      </a>
+        <button
+          id="tocButton"
+          class="toc-button"
+          type="button"
+          aria-label="Ouvrir le sommaire"
+          aria-expanded="false"
+        >
+          <span class="menu-icon">☰</span>
+          <span data-i18n="summary">Sommaire</span>
+        </button>
+
+        <a href="#top" class="logo">
+          &gt;_ Bash
+        </a>
+
+      </div>
+
+
+      <!-- LANGUE -->
+
+      <div class="language-switcher">
+
+        <button
+          class="lang-button active"
+          data-lang="fr"
+          type="button"
+        >
+          FR
+        </button>
+
+        <span>/</span>
+
+        <button
+          class="lang-button"
+          data-lang="en"
+          type="button"
+        >
+          EN
+        </button>
+
+      </div>
 
     </div>
+
 
     <div class="progress-track">
       <div id="progressBar" class="progress-bar"></div>
@@ -45,14 +75,16 @@
 
 
   <!-- =====================================================
-       SOMMAIRE LATÉRAL
+       SOMMAIRE
   ====================================================== -->
 
   <nav id="toc" class="toc">
 
     <div class="toc-header">
 
-      <strong>Sommaire</strong>
+      <strong data-i18n="summary">
+        Sommaire
+      </strong>
 
       <button
         id="closeToc"
@@ -65,27 +97,70 @@
 
     </div>
 
+
     <div class="toc-links">
 
-      <a href="#intro">Introduction</a>
-      <a href="#bash">1. Découvrir Bash</a>
-      <a href="#navigation">2. Se repérer</a>
-      <a href="#fichiers">3. Manipuler</a>
-      <a href="#lecture">4. Lire</a>
-      <a href="#grep">5. Rechercher</a>
-      <a href="#redirections">6. Redirections</a>
-      <a href="#pipes">7. Pipes</a>
-      <a href="#editeurs">8. Nano & Vim</a>
-      <a href="#workflow">9. Workflow Data</a>
-      <a href="#terminal">Terminal</a>
-      <a href="#quiz">Quiz</a>
-      <a href="#memo">Fiche mémo</a>
+      <a href="#intro" data-i18n="tocIntro">
+        Introduction
+      </a>
+
+      <a href="#bash" data-i18n="tocBash">
+        1. Découvrir Bash
+      </a>
+
+      <a href="#navigation" data-i18n="tocNavigation">
+        2. Se repérer
+      </a>
+
+      <a href="#fichiers" data-i18n="tocFiles">
+        3. Manipuler
+      </a>
+
+      <a href="#lecture" data-i18n="tocRead">
+        4. Lire
+      </a>
+
+      <a href="#grep" data-i18n="tocSearch">
+        5. Rechercher
+      </a>
+
+      <a href="#redirections" data-i18n="tocRedirect">
+        6. Redirections
+      </a>
+
+      <a href="#pipes">
+        7. Pipes
+      </a>
+
+      <a href="#editeurs" data-i18n="tocEditors">
+        8. Nano & Vim
+      </a>
+
+      <a href="#workflow">
+        9. Workflow Data
+      </a>
+
+      <a href="#terminal">
+        Terminal
+      </a>
+
+      <a href="#quiz">
+        Quiz
+      </a>
+
+      <a href="#memo" data-i18n="tocMemo">
+        Fiche mémo
+      </a>
 
     </div>
 
   </nav>
 
-  <div id="tocOverlay" class="toc-overlay"></div>
+
+  <div
+    id="tocOverlay"
+    class="toc-overlay"
+  ></div>
 
 
   <!-- =====================================================
@@ -96,30 +171,50 @@
 
 
     <!-- ===================================================
-         INTRODUCTION
+         HERO
     ==================================================== -->
 
-    <section id="intro" class="hero section">
+    <section
+      id="intro"
+      class="hero section"
+    >
 
-      <p class="kicker">
+      <p
+        class="kicker"
+        data-i18n="heroMeta"
+      >
         Cours débutant · 30–40 minutes
       </p>
 
-      <h1>
+
+      <h1 data-i18n="title">
         Introduction à Bash
       </h1>
 
-      <p class="lead">
+
+      <p
+        class="lead"
+        data-i18n="heroLead"
+      >
         Apprenez à utiliser le terminal progressivement,
         à travers des commandes simples, des exercices
         et une mise en pratique concrète.
       </p>
 
-      <div class="intro-note">
+
+      <div
+        class="intro-note"
+        data-i18n="noPrerequisite"
+      >
         Aucun prérequis n’est nécessaire.
       </div>
 
-      <a href="#bash" class="start-link">
+
+      <a
+        href="#presentation"
+        class="start-link"
+        data-i18n="start"
+      >
         Commencer →
       </a>
 
@@ -130,40 +225,77 @@
 
 
       <!-- =================================================
-           PRÉSENTATION
+           PRESENTATION
       ================================================== -->
 
-      <section class="section">
+      <section
+        id="presentation"
+        class="section"
+      >
 
-        <p>
+        <p data-i18n="intro1">
           Bash est un outil qui permet de communiquer avec un ordinateur
           en écrivant des commandes dans un terminal, plutôt qu'en utilisant
           uniquement une interface graphique.
         </p>
 
-        <p>
-          Ce type d'outil est appelé un <strong>shell</strong> :
-          il reçoit les commandes écrites par l'utilisateur,
-          les interprète, puis demande au système de les exécuter.
-        </p>
 
-        <p>
-          Bash est particulièrement utilisé dans les environnements
-          Unix et Linux pour naviguer dans les fichiers,
-          les manipuler et automatiser certaines tâches.
+        <p data-i18n="intro2">
+          Ce type d'outil est appelé un shell : il reçoit les commandes
+          écrites par l'utilisateur, les interprète, puis demande au système
+          de les exécuter.
         </p>
 
 
-        <h2>Objectifs du cours</h2>
+        <p data-i18n="intro3">
+          Bash est particulièrement utilisé dans les environnements Unix
+          et Linux pour naviguer dans les fichiers, les manipuler
+          et automatiser certaines tâches.
+        </p>
+
+
+        <h2 data-i18n="objectivesTitle">
+          Objectifs du cours
+        </h2>
+
+
+        <p data-i18n="objectivesIntro">
+          À la fin de ce cours, vous serez capable de :
+        </p>
+
 
         <ul>
-          <li>comprendre le rôle de Bash et du terminal ;</li>
-          <li>naviguer dans les fichiers et dossiers ;</li>
-          <li>créer, copier, déplacer et supprimer des fichiers ;</li>
-          <li>consulter et rechercher du contenu ;</li>
-          <li>utiliser les redirections et les pipes ;</li>
-          <li>modifier un fichier depuis le terminal.</li>
+          <li data-i18n="obj1">
+            comprendre le rôle de Bash et du terminal ;
+          </li>
+
+          <li data-i18n="obj2">
+            naviguer dans les fichiers et dossiers ;
+          </li>
+
+          <li data-i18n="obj3">
+            créer, copier, déplacer et supprimer des fichiers ;
+          </li>
+
+          <li data-i18n="obj4">
+            consulter et rechercher du contenu ;
+          </li>
+
+          <li data-i18n="obj5">
+            utiliser les redirections et les pipes ;
+          </li>
+
+          <li data-i18n="obj6">
+            modifier un fichier depuis le terminal.
+          </li>
         </ul>
+
+
+        <p data-i18n="objectivesEnd">
+          L'objectif n'est pas de mémoriser une liste de commandes,
+          mais de comprendre comment les commandes fonctionnent
+          et comment les combiner pour résoudre un problème.
+        </p>
 
       </section>
 
@@ -172,96 +304,173 @@
            1. BASH
       ================================================== -->
 
-      <section id="bash" class="section">
+      <section
+        id="bash"
+        class="section"
+      >
 
-        <span class="section-number">01</span>
+        <span class="section-number">
+          01
+        </span>
 
-        <h2>Découvrir Bash</h2>
+        <h2 data-i18n="discoverBash">
+          Découvrir Bash
+        </h2>
 
 
-        <h3>Terminal, shell et Bash</h3>
+        <h3 data-i18n="terminalShellBash">
+          Terminal, shell et Bash
+        </h3>
 
-        <p>
-          Le <strong>terminal</strong> est l'interface qui permet
-          d'interagir avec un ordinateur en utilisant du texte.
+
+        <p data-i18n="terminalDefinition">
+          Le terminal est l'interface qui permet d'interagir
+          avec un ordinateur en utilisant du texte.
         </p>
 
-        <p>
+
+        <p data-i18n="shellDefinition">
           Le programme qui interprète les commandes saisies
-          dans le terminal est appelé un <strong>shell</strong>.
+          dans le terminal est appelé un shell.
         </p>
 
-        <p>
-          <strong>Bash</strong>, pour <em>Bourne Again SHell</em>,
-          est l'un des shells les plus couramment utilisés
-          dans les environnements Unix et Linux.
+
+        <p data-i18n="bashDefinition">
+          Bash, pour Bourne Again SHell, est l'un des shells
+          les plus couramment utilisés dans les environnements
+          Unix et Linux.
         </p>
 
-        <pre><code>Terminal → interface
+
+        <p data-i18n="rememberSimply">
+          On peut donc retenir simplement :
+        </p>
+
+
+        <pre><code data-i18n-code="terminalDiagram">Terminal → interface
 Shell    → programme qui interprète les commandes
 Bash     → un shell</code></pre>
 
 
-        <h3>Syntaxe Bash</h3>
-
-        <p>
-          Une commande Bash est généralement composée d'un nom de commande,
-          éventuellement suivi d'options et d'arguments.
+        <p data-i18n="lessonUse">
+          Dans cette leçon, nous utiliserons Bash pour interagir
+          avec le système de fichiers et manipuler des données textuelles.
         </p>
 
-        <p>Par exemple :</p>
+
+        <h3 data-i18n="bashSyntax">
+          Syntaxe Bash
+        </h3>
+
+
+        <h4 data-i18n="firstCommand">
+          Une première commande
+        </h4>
+
+
+        <p data-i18n="commandComposition">
+          Une commande Bash est généralement composée d'un nom
+          de commande, éventuellement suivi d'options et d'arguments.
+        </p>
+
+
+        <p data-i18n="example">
+          Prenons un exemple :
+        </p>
+
 
         <pre><code>ls -l Documents</code></pre>
 
-        <pre><code>ls      -l      Documents
-│       │       │
-│       │       └── argument
-│       └────────── option
-└────────────────── commande</code></pre>
 
-        <p>Dans cet exemple :</p>
+        <p data-i18n="decomposition">
+          Cette commande peut être décomposée ainsi :
+        </p>
+
+
+        <pre><code data-i18n-code="commandDiagram">ls      -l      Documents
+│       │       │
+│       │       └── argument : indique sur quoi agit la commande
+│       └────────── option : modifie le comportement de la commande
+└────────────────── commande : indique l'action à effectuer</code></pre>
+
+
+        <p data-i18n="inExample">
+          Dans cet exemple :
+        </p>
+
 
         <ul>
-          <li><code>ls</code> est la commande ;</li>
-          <li><code>-l</code> est une option ;</li>
-          <li><code>Documents</code> est un argument.</li>
+
+          <li data-i18n="lsExplanation">
+            ls est la commande : elle permet d'afficher
+            le contenu d'un dossier.
+          </li>
+
+          <li data-i18n="optionExplanation">
+            -l est une option : elle demande un affichage détaillé.
+          </li>
+
+          <li data-i18n="argumentExplanation">
+            Documents est un argument : il indique le dossier
+            sur lequel la commande agit.
+          </li>
+
         </ul>
 
 
         <aside class="note">
 
-          <strong>À retenir</strong>
+          <strong data-i18n="keyTakeaway">
+            À retenir
+          </strong>
 
-          <p>
-            Une commande peut être utilisée seule ou complétée
-            par des options et des arguments.
+          <p data-i18n="commandTakeaway">
+            Une commande peut être utilisée seule ou être complétée
+            par des options et des arguments selon l'action souhaitée.
           </p>
 
         </aside>
 
 
-        <h3>Pourquoi voit-on parfois <code>$</code> ?</h3>
+        <h3 data-i18n="whyDollar">
+          Pourquoi voit-on parfois $ ?
+        </h3>
 
-        <p>
-          Dans certains tutoriels, vous verrez les commandes
-          écrites comme ceci :
+
+        <p data-i18n="tutorialDollar">
+          Dans les tutoriels, vous verrez souvent
+          les commandes écrites comme ceci :
         </p>
+
 
         <pre><code>$ pwd</code></pre>
 
-        <p>
-          Le symbole <code>$</code> correspond au
-          <strong>prompt du shell</strong>.
+
+        <p data-i18n="promptExplanation">
+          Le symbole $ correspond au prompt du shell.
           Il indique que le terminal attend une nouvelle commande.
         </p>
 
-        <p>
-          Il ne fait <strong>pas partie de la commande</strong>.
+
+        <p data-i18n="notCommand">
+          Il ne fait pas partie de la commande.
         </p>
 
-        <p>Vous devez donc saisir :</p>
+
+        <p data-i18n="youType">
+          Vous devez donc saisir :
+        </p>
+
 
         <pre><code>pwd</code></pre>
+
+
+        <p data-i18n="notType">
+          et non :
+        </p>
+
+
+        <pre><code>$ pwd</code></pre>
 
       </section>
 
@@ -270,37 +479,75 @@ Bash     → un shell</code></pre>
            2. NAVIGATION
       ================================================== -->
 
-      <section id="navigation" class="section">
+      <section
+        id="navigation"
+        class="section"
+      >
 
-        <span class="section-number">02</span>
+        <span class="section-number">
+          02
+        </span>
 
-        <h2>
+
+        <h2 data-i18n="navigationTitle">
           Se repérer dans le système de fichiers
         </h2>
 
 
-        <h3>
-          <code>pwd</code> — Où suis-je ?
+        <p data-i18n="navigationIntro">
+          Avant de créer, déplacer ou supprimer des fichiers,
+          il faut d'abord comprendre où l'on se trouve
+          et comment se déplacer.
+        </p>
+
+
+        <h3 data-i18n="pwdTitle">
+          pwd — Où suis-je ?
         </h3>
+
+
+        <p data-i18n="pwdMeans">
+          pwd signifie Print Working Directory.
+        </p>
+
+
+        <p data-i18n="pwdDesc">
+          La commande affiche le chemin du répertoire courant.
+        </p>
+
 
         <pre><code>pwd</code></pre>
 
-        <p>Exemple :</p>
+
+        <p data-i18n="exampleResult">
+          Exemple de résultat :
+        </p>
+
 
         <pre><code>/home/student/projects</code></pre>
 
 
+        <p data-i18n="absoluteExplanation">
+          Le résultat est un chemin absolu : il indique
+          l'emplacement complet du dossier depuis la racine
+          du système de fichiers.
+        </p>
+
+
         <div class="practice">
 
-          <strong>À vous de jouer</strong>
+          <strong data-i18n="yourTurn">
+            À vous de jouer
+          </strong>
 
-          <p>
-            Affichez votre répertoire courant.
+          <p data-i18n="pwdExercise">
+            Ouvrez votre terminal et affichez
+            votre répertoire courant.
           </p>
 
           <details>
 
-            <summary>
+            <summary data-i18n="viewAnswer">
               Voir la réponse
             </summary>
 
@@ -311,13 +558,25 @@ Bash     → un shell</code></pre>
         </div>
 
 
-        <h3>
-          <code>ls</code> — Qu'y a-t-il ici ?
+        <h3 data-i18n="lsTitle">
+          ls — Qu'y a-t-il ici ?
         </h3>
+
+
+        <p data-i18n="lsDesc">
+          Une fois que vous savez où vous êtes,
+          vous pouvez regarder ce qui se trouve
+          dans le répertoire courant.
+        </p>
+
 
         <pre><code>ls</code></pre>
 
-        <p>Exemple :</p>
+
+        <p data-i18n="example">
+          Exemple :
+        </p>
+
 
         <pre><code>Documents
 Downloads
@@ -325,45 +584,142 @@ projects
 notes.txt</code></pre>
 
 
-        <p>Quelques options :</p>
-
-        <pre><code>ls -l
-ls -a
-ls -lah</code></pre>
-
-
-        <h3>
-          <code>mkdir</code> — Créer un dossier
+        <h3 data-i18n="moreInfo">
+          Afficher davantage d'informations
         </h3>
+
+
+        <p data-i18n="lsOptions">
+          ls accepte différentes options permettant
+          de modifier son comportement.
+        </p>
+
+
+        <pre><code>ls -l</code></pre>
+
+        <p data-i18n="longList">
+          affiche une liste détaillée.
+        </p>
+
+
+        <pre><code>ls -a</code></pre>
+
+        <p data-i18n="hiddenFiles">
+          inclut les fichiers cachés.
+        </p>
+
+
+        <pre><code>ls -h</code></pre>
+
+
+        <p data-i18n="humanSizes">
+          rend certaines tailles plus lisibles
+          lorsqu'il est utilisé avec une option
+          d'affichage détaillé.
+        </p>
+
+
+        <p data-i18n="combineOptions">
+          Les options peuvent être combinées :
+        </p>
+
+
+        <pre><code>ls -lah</code></pre>
+
+
+        <h3 data-i18n="mkdirTitle">
+          mkdir — Créer un dossier
+        </h3>
+
+
+        <p data-i18n="mkdirMeans">
+          mkdir signifie make directory.
+        </p>
+
 
         <pre><code>mkdir bash-project</code></pre>
 
 
-        <h3>
-          <code>touch</code> — Créer un fichier
+        <h3 data-i18n="touchTitle">
+          touch — Créer un fichier
         </h3>
+
+
+        <p data-i18n="touchDesc">
+          touch peut notamment être utilisé
+          pour créer un fichier vide :
+        </p>
+
 
         <pre><code>touch notes.txt</code></pre>
 
 
-        <h3>
-          <code>cd</code> — Se déplacer
+        <aside class="note">
+
+          <strong data-i18n="keyTakeaway">
+            À retenir
+          </strong>
+
+          <p data-i18n="mkdirTouchTakeaway">
+            mkdir crée un dossier. touch peut créer un fichier vide.
+          </p>
+
+        </aside>
+
+
+        <h3 data-i18n="cdTitle">
+          cd — Se déplacer
         </h3>
 
+
+        <p data-i18n="cdDesc">
+          Pour entrer dans un autre répertoire,
+          utilisez cd (change directory).
+        </p>
+
+
         <pre><code>cd Documents</code></pre>
 
-        <p>Chemin relatif :</p>
+
+        <h4 data-i18n="relativePath">
+          Chemin relatif
+        </h4>
+
 
         <pre><code>cd Documents</code></pre>
 
-        <p>Chemin absolu :</p>
+
+        <p data-i18n="relativeExplanation">
+          Documents est un chemin relatif.
+          Il est interprété à partir de votre répertoire courant.
+        </p>
+
+
+        <h4 data-i18n="absolutePath">
+          Chemin absolu
+        </h4>
+
 
         <pre><code>cd /home/student/Documents</code></pre>
 
 
+        <p data-i18n="absoluteIndependent">
+          Ce chemin est indépendant de votre répertoire courant.
+        </p>
+
+
         <h3>
-          <code>..</code>, <code>.</code> et <code>~</code>
+          <code>..</code>,
+          <code>.</code>
+          <span data-i18n="and">et</span>
+          <code>~</code>
         </h3>
+
+
+        <p data-i18n="notationsIntro">
+          Bash utilise plusieurs notations pratiques
+          pour désigner des emplacements dans l'arborescence.
+        </p>
 
 
         <div class="table-wrap">
@@ -372,8 +728,13 @@ ls -lah</code></pre>
 
             <thead>
               <tr>
-                <th>Notation</th>
-                <th>Signification</th>
+                <th data-i18n="notation">
+                  Notation
+                </th>
+
+                <th data-i18n="meaning">
+                  Signification
+                </th>
               </tr>
             </thead>
 
@@ -381,22 +742,30 @@ ls -lah</code></pre>
 
               <tr>
                 <td><code>.</code></td>
-                <td>Répertoire courant</td>
+                <td data-i18n="currentDirectory">
+                  Répertoire courant
+                </td>
               </tr>
 
               <tr>
                 <td><code>..</code></td>
-                <td>Répertoire parent</td>
+                <td data-i18n="parentDirectory">
+                  Répertoire parent
+                </td>
               </tr>
 
               <tr>
                 <td><code>~</code></td>
-                <td>Répertoire personnel</td>
+                <td data-i18n="homeDirectory">
+                  Répertoire personnel
+                </td>
               </tr>
 
               <tr>
                 <td><code>/</code></td>
-                <td>Racine du système de fichiers</td>
+                <td data-i18n="rootDirectory">
+                  Racine du système de fichiers
+                </td>
               </tr>
 
             </tbody>
@@ -406,7 +775,9 @@ ls -lah</code></pre>
         </div>
 
 
-        <h3>🧠 Mini-récap — Navigation</h3>
+        <h3 data-i18n="navigationRecap">
+          🧠 Mini-récap — Navigation
+        </h3>
 
 
         <div class="table-wrap">
@@ -414,49 +785,66 @@ ls -lah</code></pre>
           <table>
 
             <thead>
-
               <tr>
-                <th>Commande</th>
-                <th>Question à laquelle elle répond</th>
-              </tr>
+                <th data-i18n="command">
+                  Commande
+                </th>
 
+                <th data-i18n="questionAnswered">
+                  Question à laquelle elle répond
+                </th>
+              </tr>
             </thead>
 
             <tbody>
 
               <tr>
                 <td><code>pwd</code></td>
-                <td>Où suis-je ?</td>
+                <td data-i18n="whereAmI">
+                  Où suis-je ?
+                </td>
               </tr>
 
               <tr>
                 <td><code>ls</code></td>
-                <td>Qu'y a-t-il ici ?</td>
+                <td data-i18n="whatsHere">
+                  Qu'y a-t-il ici ?
+                </td>
               </tr>
 
               <tr>
                 <td><code>mkdir dossier</code></td>
-                <td>Comment créer un dossier ?</td>
+                <td data-i18n="createDirectoryQuestion">
+                  Comment créer un dossier ?
+                </td>
               </tr>
 
               <tr>
                 <td><code>touch fichier</code></td>
-                <td>Comment créer un fichier vide ?</td>
+                <td data-i18n="createFileQuestion">
+                  Comment créer un fichier vide ?
+                </td>
               </tr>
 
               <tr>
                 <td><code>cd dossier</code></td>
-                <td>Comment entrer dans ce dossier ?</td>
+                <td data-i18n="enterDirectoryQuestion">
+                  Comment entrer dans ce dossier ?
+                </td>
               </tr>
 
               <tr>
                 <td><code>cd ..</code></td>
-                <td>Comment revenir au dossier parent ?</td>
+                <td data-i18n="parentQuestion">
+                  Comment revenir au dossier parent ?
+                </td>
               </tr>
 
               <tr>
                 <td><code>cd ~</code></td>
-                <td>Comment revenir à mon dossier personnel ?</td>
+                <td data-i18n="homeQuestion">
+                  Comment revenir à mon dossier personnel ?
+                </td>
               </tr>
 
             </tbody>
@@ -468,31 +856,184 @@ ls -lah</code></pre>
 
         <div class="practice">
 
-          <strong>À vous de jouer</strong>
+          <strong data-i18n="practiceYourTurn">
+            Manipulation — À vous de jouer
+          </strong>
 
-          <p>
-            Essayez de réaliser les actions suivantes :
-          </p>
 
           <ol>
-            <li>affichez votre répertoire courant ;</li>
-            <li>affichez son contenu ;</li>
-            <li>créez un dossier ;</li>
-            <li>entrez dans ce dossier ;</li>
-            <li>revenez au dossier parent.</li>
+            <li data-i18n="navExercise1">
+              affichez votre répertoire courant avec pwd ;
+            </li>
+
+            <li data-i18n="navExercise2">
+              affichez son contenu avec ls ;
+            </li>
+
+            <li data-i18n="navExercise3">
+              entrez dans un dossier existant ;
+            </li>
+
+            <li data-i18n="navExercise4">
+              vérifiez votre nouvel emplacement avec pwd ;
+            </li>
+
+            <li data-i18n="navExercise5">
+              revenez au dossier parent avec cd .. ;
+            </li>
+
+            <li data-i18n="navExercise6">
+              revenez à votre dossier personnel avec cd ~.
+            </li>
           </ol>
+
 
           <details>
 
-            <summary>
+            <summary data-i18n="viewExampleSolution">
               Voir un exemple de solution
             </summary>
 
             <pre><code>pwd
 ls
-mkdir bash-project
+cd Documents
+pwd
+cd ..
+cd ~</code></pre>
+
+          </details>
+
+        </div>
+
+
+        <h3 data-i18n="terminalTip">
+          Astuce terminal
+        </h3>
+
+
+        <ul>
+          <li data-i18n="historyUp">
+            ↑ : retrouver les commandes précédentes ;
+          </li>
+
+          <li data-i18n="historyDown">
+            ↓ : parcourir l'historique ;
+          </li>
+
+          <li data-i18n="arrows">
+            ← / → : déplacer le curseur et modifier une commande ;
+          </li>
+
+          <li data-i18n="tabComplete">
+            Tab : compléter automatiquement les noms.
+          </li>
+        </ul>
+
+      </section>
+
+
+      <!-- =================================================
+           3. FICHIERS
+      ================================================== -->
+
+      <section
+        id="fichiers"
+        class="section"
+      >
+
+        <span class="section-number">
+          03
+        </span>
+
+
+        <h2 data-i18n="filesTitle">
+          Créer et manipuler des fichiers et des dossiers
+        </h2>
+
+
+        <p data-i18n="filesIntro">
+          Maintenant que nous savons naviguer dans le système
+          de fichiers, nous pouvons commencer à le modifier.
+        </p>
+
+
+        <h3 data-i18n="copyTitle">
+          cp — Copier
+        </h3>
+
+
+        <pre><code>cp notes.txt notes_backup.txt</code></pre>
+
+
+        <p data-i18n="originalRemains">
+          Le fichier original reste présent.
+        </p>
+
+
+        <pre><code>cp SOURCE DESTINATION</code></pre>
+
+
+        <h3 data-i18n="moveTitle">
+          mv — Déplacer ou renommer
+        </h3>
+
+
+        <pre><code>mv notes_backup.txt bash-project/</code></pre>
+
+
+        <pre><code>mv notes.txt project_notes.txt</code></pre>
+
+
+        <h3 data-i18n="deleteTitle">
+          rm — Supprimer
+        </h3>
+
+
+        <pre><code>rm project_notes.txt</code></pre>
+
+
+        <aside class="warning">
+
+          <strong data-i18n="warning">
+            ⚠️ Attention
+          </strong>
+
+          <p data-i18n="rmWarning">
+            rm est une commande potentiellement destructive.
+            Vérifiez toujours le fichier ou le chemin ciblé
+            avant d'exécuter la commande.
+          </p>
+
+        </aside>
+
+
+        <div class="practice">
+
+          <strong data-i18n="organizeProject">
+            Organiser un projet
+          </strong>
+
+          <p data-i18n="createTree">
+            Créez l'arborescence suivante :
+          </p>
+
+
+          <pre><code>bash-project/
+├── data/
+└── notes.txt</code></pre>
+
+
+          <details>
+
+            <summary data-i18n="viewSolution">
+              Voir la solution
+            </summary>
+
+            <pre><code>mkdir bash-project
 cd bash-project
-cd ..</code></pre>
+mkdir data
+touch notes.txt
+ls</code></pre>
 
           </details>
 
@@ -502,75 +1043,50 @@ cd ..</code></pre>
 
 
       <!-- =================================================
-           3. FICHIERS
+           4. LECTURE
       ================================================== -->
 
-      <section id="fichiers" class="section">
+      <section
+        id="lecture"
+        class="section"
+      >
 
-        <span class="section-number">03</span>
-
-        <h2>
-          Créer et manipuler des fichiers
-        </h2>
-
-
-        <h3>
-          <code>cp</code> — Copier
-        </h3>
-
-        <pre><code>cp notes.txt notes_backup.txt</code></pre>
+        <span class="section-number">
+          04
+        </span>
 
 
-        <h3>
-          <code>mv</code> — Déplacer ou renommer
-        </h3>
-
-        <pre><code>mv notes.txt project_notes.txt</code></pre>
-
-
-        <h3>
-          <code>rm</code> — Supprimer
-        </h3>
-
-        <pre><code>rm project_notes.txt</code></pre>
-
-
-        <aside class="warning">
-
-          <strong>Attention</strong>
-
-          <p>
-            <code>rm</code> supprime directement le fichier.
-            Vérifiez toujours le fichier ciblé avant
-            d'exécuter la commande.
-          </p>
-
-        </aside>
-
-      </section>
-
-
-      <!-- =================================================
-           4. LIRE
-      ================================================== -->
-
-      <section id="lecture" class="section">
-
-        <span class="section-number">04</span>
-
-        <h2>
+        <h2 data-i18n="readFilesTitle">
           Lire le contenu des fichiers
         </h2>
 
 
-        <h3><code>cat</code></h3>
+        <h3 data-i18n="catTitle">
+          cat — Afficher le contenu
+        </h3>
+
 
         <pre><code>cat notes.txt</code></pre>
 
 
-        <h3><code>less</code></h3>
+        <p data-i18n="catUseful">
+          cat est particulièrement pratique
+          pour consulter rapidement un fichier court.
+        </p>
+
+
+        <h3 data-i18n="lessTitle">
+          less — Parcourir un fichier
+        </h3>
+
 
         <pre><code>less large_file.txt</code></pre>
+
+
+        <p data-i18n="lessUseful">
+          less est notamment utile pour consulter
+          des fichiers contenant beaucoup de lignes.
+        </p>
 
       </section>
 
@@ -579,34 +1095,86 @@ cd ..</code></pre>
            5. GREP
       ================================================== -->
 
-      <section id="grep" class="section">
+      <section
+        id="grep"
+        class="section"
+      >
 
-        <span class="section-number">05</span>
+        <span class="section-number">
+          05
+        </span>
 
-        <h2>
-          Rechercher avec <code>grep</code>
+
+        <h2 data-i18n="grepTitle">
+          Rechercher dans des fichiers avec grep
         </h2>
+
+
+        <p data-i18n="grepIntro1">
+          Imaginez un fichier CSV contenant plusieurs milliers de lignes.
+        </p>
+
+
+        <p data-i18n="grepIntro2">
+          Vous souhaitez retrouver uniquement les lignes correspondant
+          à un pays, à un statut ou à un identifiant précis.
+        </p>
+
+
+        <p data-i18n="grepIntro3">
+          Lire tout le fichier manuellement n'est pas très efficace.
+          C'est là que grep devient intéressant.
+        </p>
+
+
+        <h3 data-i18n="simpleSearch">
+          Recherche simple
+        </h3>
+
+
+        <pre><code>grep "MOTIF" FICHIER</code></pre>
+
 
         <pre><code>grep "France" customers.csv</code></pre>
 
+
+        <h3 data-i18n="caseInsensitive">
+          Recherche sans tenir compte des majuscules
+        </h3>
+
+
         <pre><code>grep -i "france" customers.csv</code></pre>
+
+
+        <h3 data-i18n="recursiveSearch">
+          Recherche récursive
+        </h3>
+
 
         <pre><code>grep -r "France" data/</code></pre>
 
 
         <div class="practice">
 
-          <strong>À vous de jouer</strong>
+          <strong data-i18n="yourTurn">
+            À vous de jouer
+          </strong>
 
-          <p>
-            Affichez uniquement les lignes contenant
-            <code>ERROR</code> dans le fichier
-            <code>status.txt</code>.
+
+          <pre><code>status: OK
+status: ERROR
+status: OK
+status: WARNING</code></pre>
+
+
+          <p data-i18n="grepExercise">
+            Affichez uniquement les lignes contenant ERROR.
           </p>
+
 
           <details>
 
-            <summary>
+            <summary data-i18n="viewSolution">
               Voir la solution
             </summary>
 
@@ -623,15 +1191,45 @@ cd ..</code></pre>
            6. REDIRECTIONS
       ================================================== -->
 
-      <section id="redirections" class="section">
+      <section
+        id="redirections"
+        class="section"
+      >
 
-        <span class="section-number">06</span>
+        <span class="section-number">
+          06
+        </span>
 
-        <h2>
+
+        <h2 data-i18n="redirectTitle">
           Rediriger la sortie d'une commande
         </h2>
 
+
+        <p data-i18n="redirectIntro">
+          Jusqu'ici, les résultats de nos commandes apparaissaient
+          directement dans le terminal.
+        </p>
+
+
+        <h3 data-i18n="writeFile">
+          &gt; — Écrire dans un fichier
+        </h3>
+
+
         <pre><code>ls > files.txt</code></pre>
+
+
+        <p data-i18n="redirectReplace">
+          Le résultat de ls est écrit dans files.txt.
+          Si le fichier existe déjà, son contenu est remplacé.
+        </p>
+
+
+        <h3 data-i18n="appendFile">
+          &gt;&gt; — Ajouter à un fichier
+        </h3>
+
 
         <pre><code>ls >> files.txt</code></pre>
 
@@ -642,8 +1240,13 @@ cd ..</code></pre>
 
             <thead>
               <tr>
-                <th>Opérateur</th>
-                <th>Comportement</th>
+                <th data-i18n="operator">
+                  Opérateur
+                </th>
+
+                <th data-i18n="behavior">
+                  Comportement
+                </th>
               </tr>
             </thead>
 
@@ -651,12 +1254,16 @@ cd ..</code></pre>
 
               <tr>
                 <td><code>&gt;</code></td>
-                <td>Remplace le contenu du fichier</td>
+                <td data-i18n="replaceBehavior">
+                  écrit en remplaçant le contenu existant
+                </td>
               </tr>
 
               <tr>
                 <td><code>&gt;&gt;</code></td>
-                <td>Ajoute le résultat à la fin du fichier</td>
+                <td data-i18n="appendBehavior">
+                  ajoute à la fin du fichier
+                </td>
               </tr>
 
             </tbody>
@@ -672,17 +1279,31 @@ cd ..</code></pre>
            7. PIPES
       ================================================== -->
 
-      <section id="pipes" class="section">
+      <section
+        id="pipes"
+        class="section"
+      >
 
-        <span class="section-number">07</span>
+        <span class="section-number">
+          07
+        </span>
 
-        <h2>
+
+        <h2 data-i18n="pipesTitle">
           Combiner des commandes avec les pipes
         </h2>
 
+
+        <p data-i18n="pipesIntro">
+          Le pipe permet d'envoyer directement
+          la sortie d'une commande vers une autre.
+        </p>
+
+
         <pre><code>ls | grep ".csv"</code></pre>
 
-        <pre><code>ls
+
+        <pre><code data-i18n-code="pipeDiagram">ls
  ↓
 liste des fichiers
  ↓
@@ -690,15 +1311,17 @@ liste des fichiers
  ↓
 grep ".csv"
  ↓
-fichiers CSV</code></pre>
+fichiers correspondant au motif</code></pre>
 
 
         <aside class="note">
 
-          <strong>À retenir</strong>
+          <strong data-i18n="keyTakeaway">
+            À retenir
+          </strong>
 
-          <p>
-            Le pipe <code>|</code> connecte la sortie
+          <p data-i18n="pipeTakeaway">
+            Le pipe permet de connecter la sortie
             d'une commande à l'entrée d'une autre.
           </p>
 
@@ -708,19 +1331,38 @@ fichiers CSV</code></pre>
 
 
       <!-- =================================================
-           8. ÉDITEURS
+           8. EDITORS
       ================================================== -->
 
-      <section id="editeurs" class="section">
+      <section
+        id="editeurs"
+        class="section"
+      >
 
-        <span class="section-number">08</span>
+        <span class="section-number">
+          08
+        </span>
 
-        <h2>
+
+        <h2 data-i18n="editorsTitle">
           Modifier des fichiers depuis le terminal
         </h2>
 
 
+        <p data-i18n="editorsIntro">
+          Deux éditeurs couramment rencontrés
+          sont Nano et Vim.
+        </p>
+
+
         <h3>Nano</h3>
+
+
+        <p data-i18n="nanoDesc">
+          Nano est un éditeur de texte en ligne de commande
+          relativement simple à prendre en main.
+        </p>
+
 
         <pre><code>nano notes.txt</code></pre>
 
@@ -733,17 +1375,24 @@ fichiers CSV</code></pre>
 
               <tr>
                 <td><code>Ctrl + O</code></td>
-                <td>Enregistrer</td>
+                <td data-i18n="save">Enregistrer</td>
               </tr>
 
               <tr>
                 <td><code>Ctrl + X</code></td>
-                <td>Quitter</td>
+                <td data-i18n="exit">Quitter</td>
               </tr>
 
               <tr>
                 <td><code>Ctrl + W</code></td>
-                <td>Rechercher</td>
+                <td data-i18n="search">Rechercher</td>
+              </tr>
+
+              <tr>
+                <td><code>Ctrl + K</code></td>
+                <td data-i18n="cutLine">
+                  Couper une ligne
+                </td>
               </tr>
 
             </tbody>
@@ -753,15 +1402,20 @@ fichiers CSV</code></pre>
         </div>
 
 
+        <h4 data-i18n="nanoLook">
+          À quoi ressemble Nano ?
+        </h4>
+
+
         <figure>
 
           <img
             src="https://itsfoss.com/content/images/size/w600/wordpress/2020/05/nano-editor-interface.png"
-            alt="Nano ouvert dans un terminal"
+            alt="Interface Nano"
           >
 
           <figcaption>
-            Exemple de l'éditeur Nano ouvert dans un terminal.
+            Source : It's FOSS — Editing Files With Nano in Linux
           </figcaption>
 
         </figure>
@@ -769,17 +1423,38 @@ fichiers CSV</code></pre>
 
         <h3>Vim</h3>
 
-        <pre><code>vim notes.txt</code></pre>
 
-        <p>
-          Lorsque vous ouvrez Vim, vous êtes d'abord
-          en <strong>mode normal</strong>.
+        <p data-i18n="vimDesc">
+          Vim est un éditeur de texte puissant
+          et très utilisé dans les environnements Unix/Linux.
         </p>
 
-        <p>
-          Appuyez sur <code>i</code> pour passer
-          en <strong>mode insertion</strong>
-          et commencer à écrire.
+
+        <pre><code>vim notes.txt</code></pre>
+
+
+        <p data-i18n="vimModes">
+          Vim fonctionne avec différents modes,
+          ce qui le distingue notamment de Nano.
+        </p>
+
+
+        <p data-i18n="vimNormal">
+          Lorsque vous ouvrez Vim, vous êtes d'abord
+          en mode normal, utilisé pour exécuter des commandes.
+        </p>
+
+
+        <p data-i18n="vimInsert">
+          Pour commencer à écrire, appuyez sur i.
+          Vim passe alors en mode insertion.
+          L'indication -- INSERT -- apparaît généralement
+          en bas du terminal.
+        </p>
+
+
+        <p data-i18n="vimEsc">
+          Pour revenir au mode normal, appuyez sur Esc.
         </p>
 
 
@@ -791,27 +1466,33 @@ fichiers CSV</code></pre>
 
               <tr>
                 <td><code>i</code></td>
-                <td>Passer en mode insertion</td>
+                <td data-i18n="insertMode">
+                  Passer en mode insertion
+                </td>
               </tr>
 
               <tr>
                 <td><code>Esc</code></td>
-                <td>Revenir au mode normal</td>
+                <td data-i18n="normalMode">
+                  Revenir au mode normal
+                </td>
               </tr>
 
               <tr>
                 <td><code>:w</code></td>
-                <td>Enregistrer</td>
+                <td data-i18n="save">Enregistrer</td>
               </tr>
 
               <tr>
                 <td><code>:q</code></td>
-                <td>Quitter</td>
+                <td data-i18n="exit">Quitter</td>
               </tr>
 
               <tr>
                 <td><code>:wq</code></td>
-                <td>Enregistrer et quitter</td>
+                <td data-i18n="saveQuit">
+                  Enregistrer et quitter
+                </td>
               </tr>
 
             </tbody>
@@ -821,15 +1502,20 @@ fichiers CSV</code></pre>
         </div>
 
 
+        <h4 data-i18n="vimLook">
+          À quoi ressemble Vim ?
+        </h4>
+
+
         <figure>
 
           <img
             src="https://itsfoss.com/content/images/2024/12/vi-insert-mode-1.png"
-            alt="Vim ouvert dans un terminal en mode insertion"
+            alt="Interface Vim"
           >
 
           <figcaption>
-            Exemple de Vim ouvert dans un terminal.
+            Source : It's FOSS — Vi Editor Basics
           </figcaption>
 
         </figure>
@@ -841,17 +1527,26 @@ fichiers CSV</code></pre>
            9. WORKFLOW
       ================================================== -->
 
-      <section id="workflow" class="section">
+      <section
+        id="workflow"
+        class="section"
+      >
 
-        <span class="section-number">09</span>
+        <span class="section-number">
+          09
+        </span>
 
-        <h2>
-          Un petit workflow Data
+
+        <h2 data-i18n="workflowTitle">
+          Mise en pratique — Un petit workflow Data
         </h2>
 
-        <p>
-          Imaginez que vous récupérez le dossier suivant :
+
+        <p data-i18n="workflowIntro">
+          Nous avons étudié chaque notion séparément.
+          Il est maintenant temps de les combiner.
         </p>
+
 
         <pre><code>sales-project/
 ├── customers.csv
@@ -861,11 +1556,17 @@ fichiers CSV</code></pre>
 └── report.txt</code></pre>
 
 
+        <h3 data-i18n="mission1">
+          Mission 1 — Organiser les fichiers
+        </h3>
+
+
         <details>
 
-          <summary>
-            Mission 1 — Voir la solution
+          <summary data-i18n="viewPossibleSolution">
+            Voir une solution possible
           </summary>
+
 
           <pre><code>mkdir data
 mkdir reports
@@ -876,10 +1577,15 @@ mv notes.txt report.txt reports/</code></pre>
         </details>
 
 
+        <h3 data-i18n="mission2">
+          Mission 2 — Rechercher des clients
+        </h3>
+
+
         <details>
 
-          <summary>
-            Mission 2 — Voir la solution
+          <summary data-i18n="viewSolution">
+            Voir la solution
           </summary>
 
           <pre><code>grep "France" data/customers.csv</code></pre>
@@ -887,13 +1593,50 @@ mv notes.txt report.txt reports/</code></pre>
         </details>
 
 
+        <h3 data-i18n="mission3">
+          Mission 3 — Conserver le résultat
+        </h3>
+
+
         <details>
 
-          <summary>
-            Mission 3 — Voir la solution
+          <summary data-i18n="viewSolution">
+            Voir la solution
           </summary>
 
           <pre><code>grep "France" data/customers.csv > french_customers.csv</code></pre>
+
+        </details>
+
+
+        <h3 data-i18n="mission4">
+          Mission 4 — Vérifier
+        </h3>
+
+
+        <details>
+
+          <summary data-i18n="viewSolution">
+            Voir la solution
+          </summary>
+
+          <pre><code>cat french_customers.csv</code></pre>
+
+        </details>
+
+
+        <h3 data-i18n="mission5">
+          Mission 5 — Utiliser un pipe
+        </h3>
+
+
+        <details>
+
+          <summary data-i18n="viewSolution">
+            Voir la solution
+          </summary>
+
+          <pre><code>ls data | grep ".csv"</code></pre>
 
         </details>
 
@@ -904,15 +1647,22 @@ mv notes.txt report.txt reports/</code></pre>
            TERMINAL
       ================================================== -->
 
-      <section id="terminal" class="section">
+      <section
+        id="terminal"
+        class="section"
+      >
 
-        <span class="section-number">+</span>
+        <span class="section-number">
+          +
+        </span>
 
-        <h2>
+
+        <h2 data-i18n="trainingTerminal">
           Terminal d'entraînement
         </h2>
 
-        <p>
+
+        <p data-i18n="terminalSimulation">
           Testez quelques commandes sans risque.
           Ce terminal est entièrement simulé.
         </p>
@@ -923,7 +1673,11 @@ mv notes.txt report.txt reports/</code></pre>
           <div
             id="terminalOutput"
             class="terminal-output"
-          >Tapez help pour afficher les commandes disponibles.</div>
+            data-i18n-terminal="terminalWelcome"
+          >
+            Tapez help pour afficher les commandes disponibles.
+          </div>
+
 
           <div class="terminal-line">
 
@@ -970,11 +1724,19 @@ mv notes.txt report.txt reports/</code></pre>
            QUIZ
       ================================================== -->
 
-      <section id="quiz" class="section">
+      <section
+        id="quiz"
+        class="section"
+      >
 
-        <span class="section-number">10</span>
+        <span class="section-number">
+          10
+        </span>
 
-        <h2>Quiz final</h2>
+
+        <h2 data-i18n="quizTitle">
+          Quiz — Vérifier ses connaissances
+        </h2>
 
 
         <div
@@ -982,9 +1744,10 @@ mv notes.txt report.txt reports/</code></pre>
           data-answer="pwd"
         >
 
-          <p>
-            Quelle commande affiche le répertoire courant ?
+          <p data-i18n="quizQuestion1">
+            Quelle commande permet d'afficher le répertoire courant ?
           </p>
+
 
           <label>
             <input
@@ -992,8 +1755,9 @@ mv notes.txt report.txt reports/</code></pre>
               name="q1"
               value="ls"
             >
-            ls
+            <code>ls</code>
           </label>
+
 
           <label>
             <input
@@ -1001,8 +1765,9 @@ mv notes.txt report.txt reports/</code></pre>
               name="q1"
               value="pwd"
             >
-            pwd
+            <code>pwd</code>
           </label>
+
 
           <label>
             <input
@@ -1010,12 +1775,17 @@ mv notes.txt report.txt reports/</code></pre>
               name="q1"
               value="cd"
             >
-            cd
+            <code>cd</code>
           </label>
 
-          <button class="check-answer">
+
+          <button
+            class="check-answer"
+            data-i18n="check"
+          >
             Vérifier
           </button>
+
 
           <p class="feedback"></p>
 
@@ -1027,9 +1797,10 @@ mv notes.txt report.txt reports/</code></pre>
           data-answer="append"
         >
 
-          <p>
-            Que fait <code>&gt;&gt;</code> ?
+          <p data-i18n="quizQuestion2">
+            Que fait l'opérateur >> ?
           </p>
+
 
           <label>
 
@@ -1039,9 +1810,12 @@ mv notes.txt report.txt reports/</code></pre>
               value="replace"
             >
 
-            Remplace le contenu
+            <span data-i18n="replaceContent">
+              Il remplace le contenu.
+            </span>
 
           </label>
+
 
           <label>
 
@@ -1051,13 +1825,20 @@ mv notes.txt report.txt reports/</code></pre>
               value="append"
             >
 
-            Ajoute à la fin
+            <span data-i18n="appendContent">
+              Il ajoute à la fin.
+            </span>
 
           </label>
 
-          <button class="check-answer">
+
+          <button
+            class="check-answer"
+            data-i18n="check"
+          >
             Vérifier
           </button>
+
 
           <p class="feedback"></p>
 
@@ -1067,14 +1848,20 @@ mv notes.txt report.txt reports/</code></pre>
 
 
       <!-- =================================================
-           FICHE MÉMO
+           MEMO
       ================================================== -->
 
-      <section id="memo" class="section">
+      <section
+        id="memo"
+        class="section"
+      >
 
-        <span class="section-number">11</span>
+        <span class="section-number">
+          11
+        </span>
 
-        <h2>
+
+        <h2 data-i18n="memoTitle">
           Fiche mémo
         </h2>
 
@@ -1084,6 +1871,7 @@ mv notes.txt report.txt reports/</code></pre>
           class="memo-search"
           type="search"
           placeholder="Rechercher une commande..."
+          data-i18n-placeholder="memoPlaceholder"
         >
 
 
@@ -1095,62 +1883,114 @@ mv notes.txt report.txt reports/</code></pre>
 
               <tr>
                 <td><code>pwd</code></td>
-                <td>Répertoire courant</td>
+                <td data-i18n="memoPwd">
+                  Afficher le répertoire courant
+                </td>
               </tr>
 
               <tr>
                 <td><code>ls</code></td>
-                <td>Afficher le contenu</td>
+                <td data-i18n="memoLs">
+                  Afficher le contenu d'un dossier
+                </td>
               </tr>
 
               <tr>
                 <td><code>cd</code></td>
-                <td>Changer de dossier</td>
+                <td data-i18n="memoCd">
+                  Changer de répertoire
+                </td>
               </tr>
 
               <tr>
                 <td><code>mkdir</code></td>
-                <td>Créer un dossier</td>
+                <td data-i18n="memoMkdir">
+                  Créer un dossier
+                </td>
               </tr>
 
               <tr>
                 <td><code>touch</code></td>
-                <td>Créer un fichier</td>
+                <td data-i18n="memoTouch">
+                  Créer un fichier
+                </td>
               </tr>
 
               <tr>
                 <td><code>cp</code></td>
-                <td>Copier</td>
+                <td data-i18n="memoCp">
+                  Copier
+                </td>
               </tr>
 
               <tr>
                 <td><code>mv</code></td>
-                <td>Déplacer / renommer</td>
+                <td data-i18n="memoMv">
+                  Déplacer ou renommer
+                </td>
               </tr>
 
               <tr>
                 <td><code>rm</code></td>
-                <td>Supprimer</td>
+                <td data-i18n="memoRm">
+                  Supprimer
+                </td>
               </tr>
 
               <tr>
                 <td><code>cat</code></td>
-                <td>Lire un fichier</td>
+                <td data-i18n="memoCat">
+                  Afficher le contenu d'un fichier
+                </td>
+              </tr>
+
+              <tr>
+                <td><code>less</code></td>
+                <td data-i18n="memoLess">
+                  Parcourir un fichier
+                </td>
               </tr>
 
               <tr>
                 <td><code>grep</code></td>
-                <td>Rechercher</td>
+                <td data-i18n="memoGrep">
+                  Rechercher du texte
+                </td>
               </tr>
 
               <tr>
                 <td><code>&gt;</code></td>
-                <td>Rediriger</td>
+                <td data-i18n="memoRedirect">
+                  Rediriger en remplaçant
+                </td>
+              </tr>
+
+              <tr>
+                <td><code>&gt;&gt;</code></td>
+                <td data-i18n="memoAppend">
+                  Rediriger en ajoutant
+                </td>
               </tr>
 
               <tr>
                 <td><code>|</code></td>
-                <td>Combiner des commandes</td>
+                <td data-i18n="memoPipe">
+                  Transmettre la sortie à une autre commande
+                </td>
+              </tr>
+
+              <tr>
+                <td><code>nano</code></td>
+                <td data-i18n="memoNano">
+                  Éditer un fichier avec Nano
+                </td>
+              </tr>
+
+              <tr>
+                <td><code>vim</code></td>
+                <td data-i18n="memoVim">
+                  Éditer un fichier avec Vim
+                </td>
               </tr>
 
             </tbody>
@@ -1168,20 +2008,30 @@ mv notes.txt report.txt reports/</code></pre>
 
       <section class="ending section">
 
-        <p class="kicker">
+        <p
+          class="kicker"
+          data-i18n="courseFinished"
+        >
           Cours terminé
         </p>
 
-        <h2>
+
+        <h2 data-i18n="basicsDone">
           Vous avez les bases.
         </h2>
 
-        <p>
+
+        <p data-i18n="endingText">
           L'objectif maintenant est surtout de pratiquer :
           naviguer, créer, rechercher et combiner les commandes.
         </p>
 
-        <a href="#memo" class="start-link">
+
+        <a
+          href="#memo"
+          class="start-link"
+          data-i18n="reviewMemo"
+        >
           Revoir la fiche mémo →
         </a>
 
@@ -1195,5 +2045,4 @@ mv notes.txt report.txt reports/</code></pre>
   <script src="script.js"></script>
 
 </body>
-
 </html>
