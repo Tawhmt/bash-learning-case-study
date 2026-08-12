@@ -48,7 +48,6 @@ const translations = {
     objectivesIntro:
       "À la fin de ce cours, vous serez capable de :",
 
-
     obj1:
       "comprendre le rôle de Bash et du terminal ;",
 
@@ -70,7 +69,6 @@ const translations = {
     objectivesEnd:
       "L'objectif n'est pas de mémoriser une liste de commandes, mais de comprendre comment les commandes fonctionnent et comment les combiner pour résoudre un problème.",
 
-
     discoverBash:
       "Découvrir Bash",
 
@@ -89,7 +87,6 @@ const translations = {
     rememberSimply:
       "On peut donc retenir simplement :",
 
-
     lessonUse:
       "Dans cette leçon, nous utiliserons Bash pour interagir avec le système de fichiers et manipuler des données textuelles.",
 
@@ -105,14 +102,11 @@ const translations = {
     example:
       "Prenons un exemple :",
 
-
     decomposition:
       "Cette commande peut être décomposée ainsi :",
 
-
     inExample:
       "Dans cet exemple :",
-
 
     lsExplanation:
       "ls est la commande : elle permet d'afficher le contenu d'un dossier.",
@@ -135,7 +129,6 @@ const translations = {
     tutorialDollar:
       "Dans les tutoriels, vous verrez souvent les commandes écrites comme ceci :",
 
-
     promptExplanation:
       "Le symbole $ correspond au prompt du shell. Il indique que le terminal attend une nouvelle commande.",
 
@@ -147,7 +140,6 @@ const translations = {
 
     notType:
       "et non :",
-
 
     navigationTitle:
       "Se repérer dans le système de fichiers",
@@ -167,7 +159,6 @@ const translations = {
     exampleResult:
       "Exemple de résultat :",
 
-
     absoluteExplanation:
       "Le résultat est un chemin absolu : il indique l'emplacement complet du dossier depuis la racine du système de fichiers.",
 
@@ -185,7 +176,6 @@ const translations = {
 
     lsDesc:
       "Une fois que vous savez où vous êtes, vous pouvez regarder ce qui se trouve dans le répertoire courant.",
-
 
     moreInfo:
       "Afficher davantage d'informations",
@@ -205,7 +195,6 @@ const translations = {
     combineOptions:
       "Les options peuvent être combinées :",
 
-
     mkdirTitle:
       "mkdir — Créer un dossier",
 
@@ -217,7 +206,6 @@ const translations = {
 
     touchDesc:
       "touch peut notamment être utilisé pour créer un fichier vide :",
-
 
     mkdirTouchTakeaway:
       "mkdir crée un dossier. touch peut créer un fichier vide.",
@@ -239,7 +227,6 @@ const translations = {
 
     absoluteIndependent:
       "Ce chemin est indépendant de votre répertoire courant.",
-
 
     and:
       "et",
@@ -264,7 +251,6 @@ const translations = {
 
     rootDirectory:
       "Racine du système de fichiers",
-
 
     navigationRecap:
       "🧠 Mini-récap — Navigation",
@@ -295,7 +281,6 @@ const translations = {
 
     homeQuestion:
       "Comment revenir à mon dossier personnel ?",
-
 
     practiceYourTurn:
       "Manipulation — À vous de jouer",
@@ -336,7 +321,6 @@ const translations = {
     tabComplete:
       "Tab : compléter automatiquement les noms.",
 
-
     filesTitle:
       "Créer et manipuler des fichiers et des dossiers",
 
@@ -367,7 +351,6 @@ const translations = {
     createTree:
       "Créez l'arborescence suivante :",
 
-
     viewSolution:
       "Voir la solution",
 
@@ -385,7 +368,6 @@ const translations = {
 
     lessUseful:
       "less est notamment utile pour consulter des fichiers contenant beaucoup de lignes.",
-
 
     grepTitle:
       "Rechercher dans des fichiers avec grep",
@@ -410,7 +392,6 @@ const translations = {
 
     grepExercise:
       "Affichez uniquement les lignes contenant ERROR.",
-
 
     redirectTitle:
       "Rediriger la sortie d'une commande",
@@ -439,7 +420,6 @@ const translations = {
     appendBehavior:
       "ajoute à la fin du fichier",
 
-
     pipesTitle:
       "Combiner des commandes avec les pipes",
 
@@ -448,7 +428,6 @@ const translations = {
 
     pipeTakeaway:
       "Le pipe permet de connecter la sortie d'une commande à l'entrée d'une autre.",
-
 
     editorsTitle:
       "Modifier des fichiers depuis le terminal",
@@ -473,7 +452,6 @@ const translations = {
 
     nanoLook:
       "À quoi ressemble Nano ?",
-
 
     vimDesc:
       "Vim est un éditeur de texte puissant et très utilisé dans les environnements Unix/Linux.",
@@ -502,7 +480,6 @@ const translations = {
     vimLook:
       "À quoi ressemble Vim ?",
 
-
     workflowTitle:
       "Mise en pratique — Un petit workflow Data",
 
@@ -527,7 +504,6 @@ const translations = {
     viewPossibleSolution:
       "Voir une solution possible",
 
-
     trainingTerminal:
       "Terminal d'entraînement",
 
@@ -536,7 +512,6 @@ const translations = {
 
     terminalWelcome:
       "Tapez help pour afficher les commandes disponibles.",
-
 
     quizTitle:
       "Quiz — Vérifier ses connaissances",
@@ -564,7 +539,6 @@ const translations = {
 
     chooseAnswer:
       "Choisissez une réponse.",
-
 
     memoTitle:
       "Fiche mémo",
@@ -620,7 +594,6 @@ const translations = {
     memoVim:
       "Éditer un fichier avec Vim",
 
-
     courseFinished:
       "Cours terminé",
 
@@ -672,7 +645,6 @@ const translations = {
     tocMemo:
       "Cheat sheet",
 
-
     heroMeta:
       "Beginner course · 30–40 minutes",
 
@@ -688,7 +660,6 @@ const translations = {
     start:
       "Start the course →",
 
-
     intro1:
       "Bash is a tool that allows you to communicate with a computer by typing commands in a terminal, rather than using only a graphical interface.",
 
@@ -697,7 +668,6 @@ const translations = {
 
     intro3:
       "Bash is particularly used in Unix and Linux environments to navigate through files, manipulate them, and automate certain tasks.",
-
 
     objectivesTitle:
       "Course objectives",
@@ -726,7 +696,6 @@ const translations = {
     objectivesEnd:
       "The goal is not to memorize a list of commands, but to understand how commands work and how to combine them to solve a problem.",
 
-
     discoverBash:
       "Discovering Bash",
 
@@ -747,7 +716,6 @@ const translations = {
 
     lessonUse:
       "In this lesson, we will use Bash to interact with the file system and manipulate text data.",
-
 
     bashSyntax:
       "Bash syntax",
@@ -782,7 +750,6 @@ const translations = {
     commandTakeaway:
       "A command can be used on its own or completed with options and arguments depending on the action you want to perform.",
 
-
     whyDollar:
       "Why do we sometimes see $ ?",
 
@@ -801,13 +768,11 @@ const translations = {
     notType:
       "and not:",
 
-
     navigationTitle:
       "Finding your way around the file system",
 
     navigationIntro:
       "Before creating, moving, or deleting files, you first need to understand where you are and how to move around.",
-
 
     pwdTitle:
       "pwd — Where am I?",
@@ -824,7 +789,6 @@ const translations = {
     absoluteExplanation:
       "The result is an absolute path: it indicates the complete location of the directory from the root of the file system.",
 
-
     yourTurn:
       "Your turn",
 
@@ -833,7 +797,6 @@ const translations = {
 
     viewAnswer:
       "View the answer",
-
 
     lsTitle:
       "ls — What's here?",
@@ -859,7 +822,6 @@ const translations = {
     combineOptions:
       "Options can be combined:",
 
-
     mkdirTitle:
       "mkdir — Create a directory",
 
@@ -874,7 +836,6 @@ const translations = {
 
     mkdirTouchTakeaway:
       "mkdir creates a directory. touch can create an empty file.",
-
 
     cdTitle:
       "cd — Move around",
@@ -893,7 +854,6 @@ const translations = {
 
     absoluteIndependent:
       "This path is independent of your current directory.",
-
 
     and:
       "and",
@@ -919,9 +879,8 @@ const translations = {
     rootDirectory:
       "Root of the file system",
 
-
     navigationRecap:
-      "🧠 Mini recap — Navigation",
+      "🧠 Quick recap — Navigation",
 
     command:
       "Command",
@@ -950,7 +909,6 @@ const translations = {
     homeQuestion:
       "How do I return to my home directory?",
 
-
     practiceYourTurn:
       "Practice — Your turn",
 
@@ -972,7 +930,6 @@ const translations = {
     navExercise6:
       "return to your home directory with cd ~.",
 
-
     viewExampleSolution:
       "View an example solution",
 
@@ -990,7 +947,6 @@ const translations = {
 
     tabComplete:
       "Tab : automatically complete names.",
-
 
     filesTitle:
       "Creating and manipulating files and directories",
@@ -1016,7 +972,6 @@ const translations = {
     rmWarning:
       "rm is a potentially destructive command. Always check the file or path you are targeting before running the command.",
 
-
     organizeProject:
       "Organize a project",
 
@@ -1025,7 +980,6 @@ const translations = {
 
     viewSolution:
       "View the solution",
-
 
     readFilesTitle:
       "Reading file contents",
@@ -1041,7 +995,6 @@ const translations = {
 
     lessUseful:
       "less is particularly useful for viewing files containing many lines.",
-
 
     grepTitle:
       "Searching files with grep",
@@ -1066,7 +1019,6 @@ const translations = {
 
     grepExercise:
       "Display only the lines containing ERROR.",
-
 
     redirectTitle:
       "Redirecting the output of a command",
@@ -1095,7 +1047,6 @@ const translations = {
     appendBehavior:
       "adds to the end of the file",
 
-
     pipesTitle:
       "Combining commands with pipes",
 
@@ -1104,7 +1055,6 @@ const translations = {
 
     pipeTakeaway:
       "The pipe allows you to connect the output of one command to the input of another.",
-
 
     editorsTitle:
       "Editing files from the terminal",
@@ -1129,7 +1079,6 @@ const translations = {
 
     nanoLook:
       "What does Nano look like?",
-
 
     vimDesc:
       "Vim is a powerful text editor widely used in Unix/Linux environments.",
@@ -1158,7 +1107,6 @@ const translations = {
     vimLook:
       "What does Vim look like?",
 
-
     workflowTitle:
       "Practice — A small Data workflow",
 
@@ -1183,7 +1131,6 @@ const translations = {
     viewPossibleSolution:
       "View a possible solution",
 
-
     trainingTerminal:
       "Practice terminal",
 
@@ -1192,7 +1139,6 @@ const translations = {
 
     terminalWelcome:
       "Type help to display the available commands.",
-
 
     quizTitle:
       "Quiz — Check your knowledge",
@@ -1220,7 +1166,6 @@ const translations = {
 
     chooseAnswer:
       "Choose an answer.",
-
 
     memoTitle:
       "Cheat sheet",
@@ -1276,7 +1221,6 @@ const translations = {
     memoVim:
       "Edit a file with Vim",
 
-
     courseFinished:
       "Course completed",
 
@@ -1291,10 +1235,7 @@ const translations = {
 
   }
 
-};
-
-
-/* =========================================================
+};/* =========================================================
    TRANSLATED CODE BLOCKS
 ========================================================= */
 
@@ -1376,12 +1317,10 @@ function setLanguage(language) {
 
   currentLanguage = language;
 
-
   localStorage.setItem(
     "bash-course-language",
     language
   );
-
 
   document.documentElement.lang =
     language;
